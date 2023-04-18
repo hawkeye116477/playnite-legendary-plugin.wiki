@@ -2,7 +2,7 @@
 
 If you see that message, then you need to check if Legendary binary is in right place. It needs to be at `C:\Program Files\Legendary` or installed with `pip` or place added to PATH environment variable or plugin's settings.
 
-PS: Installing with `pip` is the most recommended method, so even if you have it at both places, then plugin see pip package as first unless you change that at plugin's settings.
+PS: Installing with `pip` is the most recommended method, so even if you have it at both places, then plugin will see pip package as first unless you change that at plugin's settings.
 
 ### Game doesn't start properly 
 
