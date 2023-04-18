@@ -1,3 +1,7 @@
+### Legendary Launcher is not installed.
+
+If you see that message, then you need to check if Legendary binary is in right place. It needs to be at `C:\Program Files\Legendary` or installed with `pip` or place added to PATH environment variable or plugin's settings.
+
 ### Game doesn't start properly 
 
 Some games might not start properly when option to start game in offline mode is enabled.
