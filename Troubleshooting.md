@@ -21,7 +21,7 @@ You can set only specific games to run directly without legendary client. To do 
 
 ### Some installed games not detected as installed
 
-Reinstall affected games to fix the issues. Usually happens when Epic's config files are damaged or when user tries to move games manually between disk drives and incorrectly mods files in `c:\ProgramData\Epic\EpicGamesLauncher\Data\Manifests\`, which Epic plugin uses to detect which and where games are installed.
+Reinstall affected games to fix the issues. Usually happens when Legendary's config files are damaged or when user tries to move games manually between disk drives.
 
 ### EA games not importing
 
