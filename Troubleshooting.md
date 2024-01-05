@@ -13,7 +13,7 @@ PS: Installing with `pip` is the most recommended method, so even if you have it
 
 Some games might not start properly when option to start game in offline mode is enabled.
 
-In that case you can exclude specific games in settings.
+In that case you can select some game, right click, choose Legendary Launcher settings and here uncheck offline mode.
 
 ### Changing only specific games to run without legendary client
 
