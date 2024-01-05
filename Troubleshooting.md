@@ -15,9 +15,9 @@ Some games might not start properly when option to start game in offline mode is
 
 In that case you can select some game, right click, choose Legendary Launcher settings and here uncheck offline mode.
 
-### Changing only specific games to run without legendary client
+### Changing only specific games to run without Legendary client
 
-You can set only specific games to run directly without legendary client. To do so:
+You can set only specific games to run directly without Legendary client. To do so:
 
 - Edit then game and go to "Actions" tab
 - Uncheck "Managed by library plugin" option
@@ -30,4 +30,4 @@ Reinstall affected games to fix the issues. Usually happens when Legendary's con
 
 ### EA games not importing
 
-Games by EA require EA app to launch, so legendary plugin intentionally doesn't import them to prevent duplicates. Use EA app integration plugin to import these games.
+Games by EA require EA app to launch, so Legendary plugin intentionally doesn't import them to prevent duplicates. Use EA app integration plugin to import these games.
