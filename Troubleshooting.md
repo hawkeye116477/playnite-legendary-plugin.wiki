@@ -12,6 +12,7 @@ PS: Installing with `pip` is the most recommended method, so even if you have it
 ### Game doesn't start properly 
 
 Some games might not start properly when option to start game in offline mode is enabled. In that case you can select some game, right click, choose Legendary Launcher settings and here uncheck offline mode.
+
 However there are also other games with other problems. Solutions for these games can be found at https://github.com/derrod/legendary/wiki/Game-workarounds, but instead of editing config file you should select some game, right click, choose Legendary Launcher settings and here do required changes.
 
 ### Changing only specific games to run without Legendary client
