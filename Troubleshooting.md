@@ -31,7 +31,7 @@ Reinstall affected games to fix the issues. Usually happens when Legendary's con
 ### EA games not importing
 
 Games by EA require EA app to launch, so Legendary plugin intentionally doesn't import them to prevent duplicates. 
-Install EA app, then go to `Plugin settings => Additional services`, then click proper button to activate games and follow instructions. And when you have done it, then use EA app integration plugin to import these games.
+Install EA app, then go to `Plugin settings => Additional services`, then click proper button to activate games and follow instructions. And when you have done it, then you can use EA app integration plugin to import these games.
 
 ### Ubisoft games not importing
 
