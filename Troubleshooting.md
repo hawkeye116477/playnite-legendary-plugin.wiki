@@ -36,4 +36,4 @@ Install EA app, then go to `Plugin settings => Additional services`, then click 
 ### Ubisoft games not importing
 
 Games by Ubisoft require Ubisoft Connect to launch, so Legendary plugin intentionally doesn't import them to prevent duplicates. 
-Go to `Plugin settings => Additional services`, then click proper button to activate games and follow instructions. And when you have done it, then you can install Ubisoft Connect and Ubisoft integration plugin to import these games.
+Go to `Plugin settings => Additional services`, then click proper button to activate games and follow instructions. And when you have done it, then you can use Ubisoft integration plugin to import these games.
