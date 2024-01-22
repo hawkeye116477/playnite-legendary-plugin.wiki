@@ -11,7 +11,7 @@ PS: Installing with `pip` is the most recommended method, so even if you have it
 
 ### Game doesn't start properly 
 
-Some games might not start properly when option to start game in offline mode is enabled. In that case you can select some game, right click, choose Legendary Launcher settings and here uncheck offline mode.
+Some games might not start properly when option to start game in offline mode is enabled. In that case you can select some game, right click, choose `Modify launch settings` and here uncheck offline mode.
 
 However there are also other games with other problems. Solutions for these games can be found at https://github.com/derrod/legendary/wiki/Game-workarounds. If some require changes in config file, then instead of that it's recommended to select some game, right click, choose Legendary Launcher settings and here make required changes.
 
@@ -30,4 +30,10 @@ Reinstall affected games to fix the issues. Usually happens when Legendary's con
 
 ### EA games not importing
 
-Games by EA require EA app to launch, so Legendary plugin intentionally doesn't import them to prevent duplicates. Use EA app integration plugin to import these games.
+Games by EA require EA app to launch, so Legendary plugin intentionally doesn't import them to prevent duplicates. 
+Install EA app, then go to `Plugin settings => Additional services`, then click proper button to activate games and follow instructions. And when you have done it, then use EA app integration plugin to import these games.
+
+### Ubisoft games not importing
+
+Games by Ubisoft require Ubisoft Connect to launch, so Legendary plugin intentionally doesn't import them to prevent duplicates. 
+Go to `Plugin settings => Additional services`, then click proper button to activate games and follow instructions. And when you have done it, then you can install Ubisoft Connect and Ubisoft integration plugin to import these games.
