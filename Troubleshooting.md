@@ -28,6 +28,10 @@ You can set only specific games to run directly without Legendary client. To do 
 
 Reinstall affected games to fix the issues. Usually happens when Legendary's config files are damaged or when user tries to move games manually between disk drives.
 
+### DLCs not importing
+
+You can install or uninstall DLCs if you select base game, then right click and choose `Manage DLCs`.
+
 ### EA games not importing
 
 Games by EA require EA app to launch, so Legendary plugin intentionally doesn't import them to prevent duplicates. 
