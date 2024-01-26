@@ -28,6 +28,12 @@ You can set only specific games to run directly without Legendary client. To do 
 
 Reinstall affected games to fix the issues. Usually happens when Legendary's config files are damaged or when user tries to move games manually between disk drives.
 
+
+### Games installed by Epic launcher not detected as installed
+
+Install Epic Store library integration plugin, connect account, import games and then go back to Legendary plugin settings, select `Migrate all games from Epic plugin` and follow instructions. When this process will complete, you can uninstall Epic plugin.
+
+
 ### DLCs not importing
 
 You can install or uninstall DLCs if you select base game, then right click and choose `Manage DLCs`.
