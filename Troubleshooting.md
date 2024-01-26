@@ -31,7 +31,7 @@ Reinstall affected games to fix the issues. Usually happens when Legendary's con
 
 ### Games installed by Epic launcher not detected as installed
 
-Install Epic Store library integration plugin, connect account, import games and then go back to Legendary plugin settings, select `Migrate all games from Epic plugin` and follow instructions. When this process will complete, you can uninstall Epic plugin.
+You should remove all games from list for Legendary if you already imported them, then install Epic Store library integration plugin, connect account, import games and then go back to Legendary plugin settings, select `Migrate all games from Epic plugin` and follow instructions. When this process will complete, you can uninstall Epic plugin.
 
 
 ### DLCs not importing
