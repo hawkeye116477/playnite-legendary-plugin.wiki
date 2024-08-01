@@ -47,3 +47,8 @@ Install EA app, then go to `Plugin settings => Additional services`, then click 
 
 Games by Ubisoft require Ubisoft Connect to launch, so Legendary plugin intentionally doesn't import them by default to prevent duplicates. 
 You can change that in Plugin settings, but not all of them can be installed with Legendary and some may need updates provided only through Ubisoft Connect, so instead of that it's recommended to go to `Plugin settings => Additional services`, then click proper button to activate games and follow instructions. And when you have done it, then you can use Ubisoft integration plugin to import these games.
+
+
+### Epic overlay not working
+
+Not all games might support overlay. However in some cases additional tools like **Special K** could cause problems.
