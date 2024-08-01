@@ -1,4 +1,4 @@
-### Legendary Launcher is not installed.
+### Legendary Launcher is not installed
 
 If you see that message, then you need to check if Legendary binary is in right place. 
 It needs to be:
