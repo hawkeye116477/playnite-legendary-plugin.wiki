@@ -1,3 +1,8 @@
+### Epic Launcher is not installed
+
+If you see that message, then you chose game from wrong library (correctly should be written Legendary in it, not Epic alone)
+
+
 ### Legendary Launcher is not installed
 
 If you see that message, then you need to check if Legendary binary is in right place. 
