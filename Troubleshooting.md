@@ -8,7 +8,7 @@ If you see that message, then you chose game from wrong library (correctly shoul
 If you see that message, then you need to check if Legendary binary is in right place. 
 It needs to be:
  * at `C:\Program Files\Legendary` or
- * at `{PlayniteDir}\Legendary` if it's portable Playnite
+ * at `{PlayniteDir}\Legendary` if it's portable Playnite or
  * installed with `pip` or
  * at `%LocalAppData%\Programs\heroic\resources\app.asar.unpacked\build\bin\win32` if Heroic (non-portable) is installed or 
  * at place added to PATH environment variable or plugin's settings.
