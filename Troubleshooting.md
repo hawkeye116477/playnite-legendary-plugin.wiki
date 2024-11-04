@@ -1,11 +1,11 @@
 ### Epic Launcher is not installed
 
-If you see that message, then you chose game from wrong library (correctly should be written Legendary in it, not Epic alone)
+If you see that message, then you chose game from wrong library (correctly should be written Legendary in it, not Epic alone).
 
 
 ### Legendary Launcher is not installed
 
-If you see that message, then you need to check if Legendary binary is in right place. 
+If you see that message, then you need to check if [Legendary binary](https://github.com/derrod/legendary/releases/latest) is in right place. 
 It needs to be:
  * at `C:\Program Files\Legendary` or
  * at `{PlayniteDir}\Legendary` if it's portable Playnite or
