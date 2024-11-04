@@ -10,7 +10,7 @@ It needs to be:
  * at `C:\Program Files\Legendary` or
  * at `{PlayniteDir}\Legendary` if it's portable Playnite or
  * installed with `pip` or
- * at `%LocalAppData%\Programs\heroic\resources\app.asar.unpacked\build\bin\win32` if Heroic (non-portable) is installed or 
+ * at `%LocalAppData%\Programs\heroic\resources\app.asar.unpacked\build\bin\x64\win32` if Heroic (non-portable) is installed or 
  * at place added to PATH environment variable or plugin's settings.
 
 PS: Installing with `pip` is the most recommended method, so even if you have it at both places, then plugin will see pip package as first unless you change that at plugin's settings.
