@@ -47,9 +47,10 @@ Reinstall affected games to fix the issues. Usually happens when Legendary's con
 You should remove all games from list for Legendary if you already imported them, then install Epic Store library integration plugin, connect account, import games and then go back to Legendary plugin settings, select `Migrate all games from Epic plugin` and follow instructions. When this process will complete, you can uninstall Epic plugin.
 
 
-### DLCs not importing
+### DLCs not importing/displaying
 
 You can install or uninstall DLCs if you select base game, then right click and choose `Manage DLCs`.
+Be aware that if you recently claimed/purchased some DLC, then you need to wait 1 week or clear cache to make it appear at list.
 
 ### EA games not importing
 
