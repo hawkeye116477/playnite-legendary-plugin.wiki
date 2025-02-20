@@ -50,6 +50,7 @@ You should remove all games from list for Legendary if you already imported them
 ### DLCs not importing/displaying
 
 You can install or uninstall DLCs if you select base game, then right click and choose `Manage DLCs`.
+
 Be aware that if you recently claimed/purchased some DLC, then you need to wait 1 week or clear cache to make it appear at list.
 
 ### EA games not importing
