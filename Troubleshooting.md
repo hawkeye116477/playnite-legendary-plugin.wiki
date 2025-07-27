@@ -59,7 +59,7 @@ Games by EA require EA app for installation and launching, so Legendary plugin i
 If you want to play them:
 1) Go to `Plugin settings => Additional services`, then click proper button to activate games and follow instructions. 
 2) Download and install [CustomLegendaryEpicUriHandler](https://github.com/hawkeye116477/CustomLegendaryEpicUriHandler/releases/latest) (I recommend to put its folder in same path as Legendary). 
-3) Use Ubisoft integration plugin to import these games.
+3) Use EA app integration plugin to import these games.
 
 ### Ubisoft games not importing
 
