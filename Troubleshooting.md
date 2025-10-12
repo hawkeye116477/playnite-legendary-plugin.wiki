@@ -21,7 +21,7 @@ Some games might not start properly when option to start game in offline mode is
 
 However there are also other games with other problems. 
 
-Some games require admin rights, but these kinds of prompts (UAC) aren't working in legendary, but you can try fixed binary from https://github.com/hawkeye116477/legendary/releases/tag/uac_fix.
+Some games require admin rights, but these kinds of prompts (UAC) aren't working in legendary, but you can try fixed binary from https://github.com/hawkeye116477/legendary/releases/latest.
 
 In case of problems with Rockstar games, try opening Rockstar Launcher, then sign in and launch game again from Playnite. 
 
