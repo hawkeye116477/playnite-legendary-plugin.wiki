@@ -5,15 +5,15 @@ If you see that message, then you chose game from wrong library (correctly shoul
 
 ### Legendary Launcher is not installed
 
-If you see that message, then you need to check if [Legendary binary](https://github.com/derrod/legendary/releases/latest) is in right place. 
+If you see that message, then you need to check if [Legendary binary](https://github.com/hawkeye116477/legendary/releases/latest) is in right place. 
 It needs to be:
  * at `C:\Program Files\Legendary` or
  * at `{PlayniteDir}\Legendary` if it's portable Playnite or
- * [installed using `pip`](https://github.com/derrod/legendary?tab=readme-ov-file#python-package-any) or
+ * ~[installed using `pip`](https://github.com/derrod/legendary?tab=readme-ov-file#python-package-any) or~ (**not** recommended)
  * at `%LocalAppData%\Programs\heroic\resources\app.asar.unpacked\build\bin\x64\win32` if Heroic (non-portable) is installed or 
  * at place added to PATH environment variable or plugin's settings.
 
-PS: Installing with `pip` is the most recommended method, so even if you have it at both places, then plugin will see pip package as first unless you change that at plugin's settings.
+PS: Installing my forked package is now recommended due to support for encrypted tokens (other packages storing login tokens in plain text way, which is less secure) and UAC fixes. In the past `pip` method was the most recommened way due to nice update manager, but since update handling is also in plugin and `pip` package is outdated, then that changed.
 
 ### Game doesn't start properly 
 
