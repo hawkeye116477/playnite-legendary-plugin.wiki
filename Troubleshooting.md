@@ -9,7 +9,7 @@ If you see that message, then you need to check if [Legendary binary](https://gi
 It needs to be:
  * at `C:\Program Files\Legendary` or
  * at `{PlayniteDir}\Legendary` if it's portable Playnite or
- * ~[installed using `pip`](https://github.com/derrod/legendary?tab=readme-ov-file#python-package-any) or~ (**not** recommended)
+ * ~[installed using `pip`](https://github.com/derrod/legendary?tab=readme-ov-file#python-package-any) or~ (**NOT** recommended)
  * at `%LocalAppData%\Programs\heroic\resources\app.asar.unpacked\build\bin\x64\win32` if Heroic (non-portable) is installed or 
  * at place added to PATH environment variable or plugin's settings.
 
