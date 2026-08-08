@@ -9,11 +9,11 @@ If you see that message, then you need to check if [Legendary binary](https://gi
 It needs to be:
  * at `C:\Program Files\Legendary` or
  * at `{PlayniteDir}\Legendary` if it's portable Playnite or
- * ~[installed using `pip`](https://github.com/derrod/legendary?tab=readme-ov-file#python-package-any) or~ (**NOT** recommended)
+ * [installed using `pip`](https://github.com/derrod/legendary?tab=readme-ov-file#python-package-any)
  * at `%LocalAppData%\Programs\heroic\resources\app.asar.unpacked\build\bin\x64\win32` if Heroic (non-portable) is installed or 
  * at place added to PATH environment variable or plugin's settings.
 
-PS: Installing my forked package is now recommended due to support for encrypted tokens (other packages storing login tokens in plain text way, which is less secure) and UAC fixes. In the past `pip` method was the most recommened way due to nice update manager, but since update handling is also in plugin and `pip` package is outdated, then that changed.
+PS: Installing my forked package is now recommended due to support for encrypted tokens (other packages storing login tokens in plain text way, which is less secure).
 
 ### Game doesn't start properly 
 
