@@ -21,8 +21,6 @@ Some games might not start properly when option to start game in offline mode is
 
 However there are also other games with other problems. 
 
-Some games require admin rights, but these kinds of prompts (UAC) aren't working in legendary, but you can try fixed binary from https://github.com/hawkeye116477/legendary/releases/latest.
-
 In case of problems with Rockstar games, try opening Rockstar Launcher, then sign in and launch game again from Playnite. 
 
 In case of other games, solutions for these can be found at https://github.com/derrod/legendary/wiki/Game-workarounds. If some require changes in config file, then instead of that it's recommended to select some game, right click, choose Legendary Launcher settings and here make required changes.
@@ -30,12 +28,13 @@ In case of other games, solutions for these can be found at https://github.com/d
 
 ### Changing only specific games to run without Legendary client
 
-You can set only specific games to run directly without Legendary client. To do so:
+You can set only specific games to run directly without Legendary client, but **be aware that will disable syncing playtime and saves to cloud**. To do so:
 
 - Edit then game and go to "Actions" tab
 - Uncheck "Managed by library plugin" option
 - Set play action to "Executable" type
 - Change "Path" variable to game's executable path
+
 
 ### Some installed games not detected as installed
 
